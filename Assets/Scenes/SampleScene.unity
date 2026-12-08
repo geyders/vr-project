@@ -472,6 +472,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1262586003715502295, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6983728421365498306, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -527,6 +531,10 @@ PrefabInstance:
     - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_Name
       value: P_RSG_CardboardBox (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3741,6 +3749,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_CeilingRubble
       objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -6126,7 +6142,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: de7e75148c43f3946ba1b09b97cd55dd, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SocketReact
-  screen: {fileID: 0}
+  screen: {fileID: 474961111}
   placedColor: {r: 0, g: 1, b: 0, a: 1}
   emptyColor: {r: 0, g: 1, b: 1, a: 1}
 --- !u!1001 &214209223
@@ -7138,6 +7154,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Textbooks (6)
       objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -7495,6 +7523,7 @@ Transform:
   - {fileID: 1090573529}
   - {fileID: 275450256}
   - {fileID: 1971154959}
+  - {fileID: 1884785720}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &258221327
@@ -8571,6 +8600,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1262586003715502295, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6983728421365498306, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.606
@@ -8614,6 +8647,10 @@ PrefabInstance:
     - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_Name
       value: P_RSG_CardboardBox (3)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -9886,6 +9923,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 616647723}
     m_Modifications:
+    - target: {fileID: 423897663522979462, guid: fce09adc48200134abe8fb9f2009774d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 443858874005133245, guid: fce09adc48200134abe8fb9f2009774d, type: 3}
       propertyPath: m_Convex
       value: 1
@@ -9933,6 +9974,10 @@ PrefabInstance:
     - target: {fileID: 9115839902154236268, guid: fce09adc48200134abe8fb9f2009774d, type: 3}
       propertyPath: m_Name
       value: P_RSG_HallPass
+      objectReference: {fileID: 0}
+    - target: {fileID: 9115839902154236268, guid: fce09adc48200134abe8fb9f2009774d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -10218,6 +10263,18 @@ PrefabInstance:
     - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
       propertyPath: m_Name
       value: P_RSG_Textbooks (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13446,7 +13503,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 1
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!114 &474961108
 MonoBehaviour:
@@ -13692,7 +13749,7 @@ Transform:
   m_GameObject: {fileID: 474961107}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 2.527, y: 0.921, z: -0.607}
+  m_LocalPosition: {x: 2.508, y: 0.921, z: -0.524}
   m_LocalScale: {x: 0.2, y: 0.2, z: 0.2}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -14371,6 +14428,14 @@ PrefabInstance:
     - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15578,6 +15643,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1262586003715502295, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6983728421365498306, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -15633,6 +15702,10 @@ PrefabInstance:
     - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_Name
       value: P_RSG_CardboardBox (4)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -17536,6 +17609,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Textbooks (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -18709,14 +18794,14 @@ LightProbeGroup:
   m_GameObject: {fileID: 636571768}
   m_Enabled: 1
   m_SourcePositions:
-  - {x: 1, y: 1, z: 1}
-  - {x: 1, y: 1, z: -1}
-  - {x: 1, y: -1, z: 1}
-  - {x: 1, y: -1, z: -1}
-  - {x: -1, y: 1, z: 1}
-  - {x: -1, y: 1, z: -1}
-  - {x: -1, y: -1, z: 1}
-  - {x: -1, y: -1, z: -1}
+  - {x: 1, y: 1, z: -2.022703}
+  - {x: 1, y: 1, z: -4.022703}
+  - {x: 1, y: -1, z: -2.022703}
+  - {x: 1, y: -1, z: -4.022703}
+  - {x: -1, y: 1, z: -2.022703}
+  - {x: -1, y: 1, z: -4.022703}
+  - {x: -1, y: -1, z: -2.022703}
+  - {x: -1, y: -1, z: -4.022703}
   m_Dering: 1
 --- !u!4 &636571770
 Transform:
@@ -18993,6 +19078,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910921624455716307, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979791938641150661, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
+      propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8162112928850910537, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
@@ -19009,7 +19098,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8795097802426828787, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -20190,7 +20279,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: 128
     m_CustomResolution: -1
     m_Strength: 1
@@ -20607,7 +20696,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5147713796545163415, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -6.353
+      value: -6.017
       objectReference: {fileID: 0}
     - target: {fileID: 5147713796545163415, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_LocalPosition.y
@@ -20648,6 +20737,14 @@ PrefabInstance:
     - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (7)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -23814,6 +23911,14 @@ LightProbeGroup:
   m_GameObject: {fileID: 796235988}
   m_Enabled: 1
   m_SourcePositions:
+  - {x: 0.6262421, y: 1.7908874, z: 1.2013772}
+  - {x: 0.6262421, y: 1.7908874, z: -0.79862285}
+  - {x: 0.6262421, y: -0.20911276, z: 1.2013772}
+  - {x: 0.6262421, y: -0.20911276, z: -0.79862285}
+  - {x: -1.3737574, y: 1.7908874, z: 1.2013772}
+  - {x: -1.3737574, y: 1.7908874, z: -0.79862285}
+  - {x: -1.3737574, y: -0.20911276, z: 1.2013772}
+  - {x: -1.3737574, y: -0.20911276, z: -0.79862285}
   - {x: 1, y: 1, z: 1}
   - {x: 1, y: 1, z: -1}
   - {x: 1, y: -1, z: 1}
@@ -23822,6 +23927,30 @@ LightProbeGroup:
   - {x: -1, y: 1, z: -1}
   - {x: -1, y: -1, z: 1}
   - {x: -1, y: -1, z: -1}
+  - {x: -0.03060608, y: 1.7908874, z: 1}
+  - {x: -0.03060608, y: 1.7908874, z: -1}
+  - {x: -0.03060608, y: -0.20911276, z: 1}
+  - {x: -0.03060608, y: -0.20911276, z: -1}
+  - {x: -2.0306058, y: 1.7908874, z: 1}
+  - {x: -2.0306058, y: 1.7908874, z: -1}
+  - {x: -2.0306058, y: -0.20911276, z: 1}
+  - {x: -2.0306058, y: -0.20911276, z: -1}
+  - {x: -0.03060608, y: 1.7908874, z: 4.2657213}
+  - {x: -0.03060608, y: 1.7908874, z: 2.2657213}
+  - {x: -0.03060608, y: -0.20911276, z: 4.2657213}
+  - {x: -0.03060608, y: -0.20911276, z: 2.2657213}
+  - {x: -2.0306058, y: 1.7908874, z: 4.2657213}
+  - {x: -2.0306058, y: 1.7908874, z: 2.2657213}
+  - {x: -2.0306058, y: -0.20911276, z: 4.2657213}
+  - {x: -2.0306058, y: -0.20911276, z: 2.2657213}
+  - {x: 0.6262421, y: 1.7908874, z: 4.2657213}
+  - {x: 0.6262421, y: 1.7908874, z: 2.2657213}
+  - {x: 0.6262421, y: -0.20911276, z: 4.2657213}
+  - {x: 0.6262421, y: -0.20911276, z: 2.2657213}
+  - {x: -1.3737574, y: 1.7908874, z: 4.2657213}
+  - {x: -1.3737574, y: 1.7908874, z: 2.2657213}
+  - {x: -1.3737574, y: -0.20911276, z: 4.2657213}
+  - {x: -1.3737574, y: -0.20911276, z: 2.2657213}
   m_Dering: 1
 --- !u!4 &796235990
 Transform:
@@ -24795,6 +24924,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (5)
       objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -25500,7 +25637,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3711972558486977775, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3890097698092376090, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_Enabled
@@ -25508,7 +25645,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3917070385393278747, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4091594807572260437, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_LocalPosition.x
@@ -26921,7 +27058,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 1
@@ -28112,11 +28249,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910921624455716307, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979791938641150661, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
+      propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8795097802426828787, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -28559,6 +28700,18 @@ PrefabInstance:
     - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
       propertyPath: m_Name
       value: P_RSG_Textbooks (8)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -30658,7 +30811,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 1
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!136 &1063808680
 CapsuleCollider:
@@ -33398,11 +33551,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1910921624455716307, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4979791938641150661, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
+      propertyPath: m_Convex
       value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 8795097802426828787, guid: 6aecb19ec5e5f1d4596679ac3448d794, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -36180,6 +36337,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (3)
       objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -36983,7 +37148,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3711972558486977775, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3890097698092376090, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_Enabled
@@ -36991,7 +37156,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3917070385393278747, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4091594807572260437, guid: 3e241e018e2a5294e82b5c81ef42a765, type: 3}
       propertyPath: m_LocalPosition.x
@@ -38610,11 +38775,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8107269461028833452, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8649149968944554782, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8919693739099640342, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_LocalPosition.x
@@ -40132,6 +40297,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1262586003715502295, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6983728421365498306, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_LocalPosition.x
       value: -8.45514
@@ -40175,6 +40344,10 @@ PrefabInstance:
     - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_Name
       value: P_RSG_CardboardBox
+      objectReference: {fileID: 0}
+    - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -40380,7 +40553,7 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5147713796545163415, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -5.751
+      value: -4.415
       objectReference: {fileID: 0}
     - target: {fileID: 5147713796545163415, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_LocalPosition.y
@@ -40421,6 +40594,14 @@ PrefabInstance:
     - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (6)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -42996,6 +43177,14 @@ PrefabInstance:
     - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (1)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -45693,6 +45882,18 @@ PrefabInstance:
     - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
       propertyPath: m_Name
       value: P_RSG_Textbooks
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -50071,11 +50272,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8107269461028833452, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8649149968944554782, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8919693739099640342, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_LocalPosition.x
@@ -50696,6 +50897,18 @@ PrefabInstance:
     - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
       propertyPath: m_Name
       value: P_RSG_Textbooks (5)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -53213,6 +53426,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Backpack
       objectReference: {fileID: 0}
+    - target: {fileID: 5463661613288489915, guid: 1d46c76fab43b6e4ead7b708175f83de, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019333250738909714, guid: 1d46c76fab43b6e4ead7b708175f83de, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -53666,6 +53887,14 @@ PrefabInstance:
     - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
       propertyPath: m_Name
       value: P_RSG_CeilingRubble (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 5493136727793199661, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6305054006285430252, guid: 30eb9058a935fdd499534507d70b8602, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -54299,6 +54528,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Textbooks (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -54892,6 +55133,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Backpack (1)
       objectReference: {fileID: 0}
+    - target: {fileID: 5463661613288489915, guid: 1d46c76fab43b6e4ead7b708175f83de, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6019333250738909714, guid: 1d46c76fab43b6e4ead7b708175f83de, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -54971,6 +55220,128 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 1446485769574870111, guid: e8bf0777615a90344865896975e82a6d, type: 3}
   m_PrefabInstance: {fileID: 1883502086}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1884785719
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1884785720}
+  - component: {fileID: 1884785721}
+  m_Layer: 0
+  m_Name: LightProbes_Room (14)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1884785720
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884785719}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -5.75, y: 1.2, z: -0.31}
+  m_LocalScale: {x: 2.5, y: 0.8, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 253807917}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!220 &1884785721
+LightProbeGroup:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1884785719}
+  m_Enabled: 1
+  m_SourcePositions:
+  - {x: 4.786614, y: 0.21448255, z: 6.9812946}
+  - {x: 4.786614, y: 0.21448255, z: 4.9812946}
+  - {x: 4.786614, y: -1.7855175, z: 6.9812946}
+  - {x: 4.786614, y: -1.7855175, z: 4.9812946}
+  - {x: 2.786614, y: 0.21448255, z: 6.9812946}
+  - {x: 2.786614, y: 0.20634341, z: 4.9812946}
+  - {x: 2.786614, y: -1.7855175, z: 6.9812946}
+  - {x: 2.786614, y: -1.7855175, z: 4.9812946}
+  - {x: 1, y: 0.81694853, z: 1}
+  - {x: 1, y: 0.81694853, z: -1}
+  - {x: 1, y: -1.1830502, z: 1}
+  - {x: 1, y: -1.1830502, z: -1}
+  - {x: -1, y: 0.81694853, z: 1}
+  - {x: -1, y: 0.8088094, z: -1}
+  - {x: -1, y: -1.1830502, z: 1}
+  - {x: -1, y: -1.1830502, z: -1}
+  - {x: 1, y: 0.81694853, z: 4.576489}
+  - {x: 1, y: 0.81694853, z: 2.576489}
+  - {x: 1, y: -1.1830502, z: 4.576489}
+  - {x: 1, y: -1.1830502, z: 2.576489}
+  - {x: -1, y: 0.81694853, z: 4.576489}
+  - {x: -1, y: 0.8088094, z: 2.576489}
+  - {x: -1, y: -1.1830502, z: 4.576489}
+  - {x: -1, y: -1.1830502, z: 2.576489}
+  - {x: 0.24667779, y: 0.81694853, z: 4.576489}
+  - {x: 0.24667779, y: 0.81694853, z: 2.576489}
+  - {x: 0.24667779, y: -1.1830502, z: 4.576489}
+  - {x: 0.24667779, y: -1.1830502, z: 2.576489}
+  - {x: -1.7533222, y: 0.81694853, z: 4.576489}
+  - {x: -1.7533222, y: 0.8088094, z: 2.576489}
+  - {x: -1.7533222, y: -1.1830502, z: 4.576489}
+  - {x: -1.7533222, y: -1.1830502, z: 2.576489}
+  - {x: 0.3836138, y: -0.14637518, z: 2.0391088}
+  - {x: 0.3836138, y: -0.14637518, z: 0.039108753}
+  - {x: 0.3836138, y: -2.1463764, z: 2.0391088}
+  - {x: 0.3836138, y: -2.1463764, z: 0.039108753}
+  - {x: -1.6163862, y: -0.14637518, z: 2.0391088}
+  - {x: -1.6163862, y: -0.15451431, z: 0.039108753}
+  - {x: -1.6163862, y: -2.1463764, z: 2.0391088}
+  - {x: -1.6163862, y: -2.1463764, z: 0.039108753}
+  - {x: 1.6145834, y: 1.7466347, z: 2.0391088}
+  - {x: 1.6145834, y: 1.7466347, z: 0.039108753}
+  - {x: 1.6145834, y: -0.25336528, z: 2.0391088}
+  - {x: 1.6145834, y: -0.25336528, z: 0.039108753}
+  - {x: -0.38541657, y: 1.7466347, z: 2.0391088}
+  - {x: -0.38541657, y: 1.7384951, z: 0.039108753}
+  - {x: -0.38541657, y: -0.25336528, z: 2.0391088}
+  - {x: -0.38541657, y: -0.25336528, z: 0.039108753}
+  - {x: 1.6145834, y: 1.7466347, z: 4.9912066}
+  - {x: 1.6145834, y: 1.7466347, z: 2.9912066}
+  - {x: 1.6145834, y: -0.25336528, z: 4.9912066}
+  - {x: 1.6145834, y: -0.25336528, z: 2.9912066}
+  - {x: -0.38541657, y: 1.7466347, z: 4.9912066}
+  - {x: -0.38541657, y: 1.7384951, z: 2.9912066}
+  - {x: -0.38541657, y: -0.25336528, z: 4.9912066}
+  - {x: -0.38541657, y: -0.25336528, z: 2.9912066}
+  - {x: 4.1669965, y: 1.7466347, z: 4.9912066}
+  - {x: 4.1669965, y: 1.7466347, z: 2.9912066}
+  - {x: 4.1669965, y: -0.25336528, z: 4.9912066}
+  - {x: 4.1669965, y: -0.25336528, z: 2.9912066}
+  - {x: 2.1669965, y: 1.7466347, z: 4.9912066}
+  - {x: 2.1669965, y: 1.7384951, z: 2.9912066}
+  - {x: 2.1669965, y: -0.25336528, z: 4.9912066}
+  - {x: 2.1669965, y: -0.25336528, z: 2.9912066}
+  - {x: 4.1669965, y: 1.7466347, z: 0.61920375}
+  - {x: 4.1669965, y: 1.7466347, z: -1.3807963}
+  - {x: 4.1669965, y: -0.25336528, z: 0.61920375}
+  - {x: 4.1669965, y: -0.25336528, z: -1.3807963}
+  - {x: 2.1669965, y: 1.7466347, z: 0.61920375}
+  - {x: 2.1669965, y: 1.7384951, z: -1.3807963}
+  - {x: 2.1669965, y: -0.25336528, z: 0.61920375}
+  - {x: 2.1669965, y: -0.25336528, z: -1.3807963}
+  - {x: 4.786614, y: 0.21448255, z: 0.61920375}
+  - {x: 4.786614, y: 0.21448255, z: -1.3807963}
+  - {x: 4.786614, y: -1.7855175, z: 0.61920375}
+  - {x: 4.786614, y: -1.7855175, z: -1.3807963}
+  - {x: 2.786614, y: 0.21448255, z: 0.61920375}
+  - {x: 2.786614, y: 0.20634341, z: -1.3807963}
+  - {x: 2.786614, y: -1.7855175, z: 0.61920375}
+  - {x: 2.786614, y: -1.7855175, z: -1.3807963}
+  m_Dering: 1
 --- !u!1001 &1887216242
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -55223,6 +55594,18 @@ PrefabInstance:
     - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
       propertyPath: m_Name
       value: P_RSG_Textbooks (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -56438,7 +56821,7 @@ GameObject:
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
-  m_StaticEditorFlags: 1
+  m_StaticEditorFlags: 0
   m_IsActive: 1
 --- !u!114 &1951435033
 MonoBehaviour:
@@ -57443,13 +57826,13 @@ Light:
   serializedVersion: 13
   m_Type: 2
   m_Color: {r: 1, g: 0.9098039, b: 0.7529412, a: 1}
-  m_Intensity: 1
+  m_Intensity: 0.5
   m_Range: 6
   m_SpotAngle: 30
   m_InnerSpotAngle: 21.80208
   m_CookieSize2D: {x: 0.5, y: 0.5}
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: 128
     m_CustomResolution: -1
     m_Strength: 1
@@ -58367,6 +58750,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: P_RSG_Textbooks (4)
       objectReference: {fileID: 0}
+    - target: {fileID: 4308814914078743435, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4406893501701331075, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8997221565296933921, guid: e6641de3283e3934c87e3b3230e13e4d, type: 3}
+      propertyPath: m_Convex
+      value: 1
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -59134,11 +59529,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 8107269461028833452, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8649149968944554782, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_StaticEditorFlags
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8919693739099640342, guid: de6a4e2e5cc9f3e4aa1f17e02928cc39, type: 3}
       propertyPath: m_LocalPosition.x
@@ -61882,6 +62277,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1262586003715502295, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6983728421365498306, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_LocalScale.x
       value: 0.7
@@ -61937,6 +62336,10 @@ PrefabInstance:
     - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
       propertyPath: m_Name
       value: P_RSG_CardboardBox (2)
+      objectReference: {fileID: 0}
+    - target: {fileID: 7755479294204844920, guid: e77d2ed947f8daa48abadc6f5c803b95, type: 3}
+      propertyPath: m_StaticEditorFlags
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
